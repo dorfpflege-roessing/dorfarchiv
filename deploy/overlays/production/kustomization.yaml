@@ -13,4 +13,4 @@ resources:
 images:
 - name: ghcr.io/dorfpflege-roessing/dorfarchiv
   newName: ghcr.io/dorfpflege-roessing/dorfarchiv
-  newTag: e376f524494e3a0fe5b0f058db366deec168c454
+  newTag: f6557a6b971c3a0c232788ec29510142a10ea91a
